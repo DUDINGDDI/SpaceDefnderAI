@@ -1,0 +1,12 @@
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\bin\Debug\net9.0\SpaceDefenderAI.Utils.deps.json
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\bin\Debug\net9.0\SpaceDefenderAI.Utils.dll
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\bin\Debug\net9.0\SpaceDefenderAI.Utils.pdb
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.GeneratedMSBuildEditorConfig.editorconfig
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.AssemblyInfoInputs.cache
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.AssemblyInfo.cs
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.csproj.CoreCompileInputs.cache
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.sourcelink.json
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.dll
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\refint\SpaceDefenderAI.Utils.dll
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\SpaceDefenderAI.Utils.pdb
+D:\git\Generative-AI-for-beginners-dotnet\05-AppCreatedWithGenAI\SpaceDefenderAI\SpaceDefenderAI.Utils\obj\Debug\net9.0\ref\SpaceDefenderAI.Utils.dll

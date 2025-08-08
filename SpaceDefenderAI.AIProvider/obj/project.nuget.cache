@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "d2yIZ5+7TYw=",
+  "success": true,
+  "projectFilePath": "D:\\git\\Generative-AI-for-beginners-dotnet\\05-AppCreatedWithGenAI\\SpaceDefenderAI\\SpaceDefenderAI.AIProvider\\SpaceDefenderAI.AIProvider.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sakms\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.0\\microsoft.extensions.configuration.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\sakms\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.0\\microsoft.extensions.primitives.9.0.0.nupkg.sha512",
+    "C:\\Users\\sakms\\.nuget\\packages\\system.text.json\\9.0.0\\system.text.json.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
